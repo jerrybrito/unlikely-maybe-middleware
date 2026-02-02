@@ -1,0 +1,1 @@
+anti-stasis>=1.5.92
